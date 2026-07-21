@@ -1,0 +1,160 @@
+{
+  "nav": {
+    "home": "首页",
+    "about": "关于我们",
+    "services": "业务方向",
+    "portfolio": "产品",
+    "advantages": "优势",
+    "contacts": "联系方式",
+    "stats": "数据",
+    "menu": "菜单",
+    "admin": "管理员"
+  },
+  "hero": {
+    "title": "综合供应领域的可靠合作伙伴",
+    "subtitle": "GSK-1 — 为工业和建筑提供设备、材料和工程解决方案。",
+    "badge": "交钥匙综合解决方案",
+    "cta": "我们的产品"
+  },
+  "about": {
+    "desc": "GSK-1结合国际供应、建筑行业和项目管理经验，为客户提供交钥匙综合解决方案。",
+    "mission_heading": "建筑和供应领域的可靠合作伙伴",
+    "mission_sub": "深耕市场超过17年",
+    "mission_text": "GSK-1是一家专注于为各种复杂程度的建筑和工业项目提供材料、设备和工程解决方案的综合供应公司。"
+  },
+  "stats": {
+    "projects_label": "个项目",
+    "projects_sub": "全球范围内已完成",
+    "clients_label": "位客户",
+    "clients_sub": "满意合作",
+    "experience_label": "年经验",
+    "experience_sub": "在供应市场",
+    "continents_label": "个大洲",
+    "continents_sub": "欧亚、北美、非洲"
+  },
+  "director": {
+    "title": "您的项目掌握在可靠的手中",
+    "quote": "我们为各种规模的设施提供建筑材料、工业设备和工程产品，在所有阶段为项目提供支持——从产品选择到现场交付。",
+    "name": "坦达利季斯·帕维尔·德米特里耶维奇",
+    "role": "GSK-1有限责任公司总经理"
+  },
+  "services": {
+    "heading": "业务方向",
+    "sub": "GSK-1为各种复杂程度的项目提供设备、材料和工程解决方案的完整供应周期。",
+    "s1_title": "建筑材料",
+    "s1_desc": "为工业和民用设施提供各类建筑材料。",
+    "s2_title": "工业设备",
+    "s2_desc": "技术和工程设备的综合供应。",
+    "s3_title": "国际物流",
+    "s3_desc": "组织运输、清关和现场交付。",
+    "s4_title": "设施配套",
+    "s4_desc": "建筑和生产场地的综合供应。",
+    "s5_title": "供应管理",
+    "s5_desc": "在所有阶段控制期限、质量和合同执行。",
+    "s6_title": "工程支持",
+    "s6_desc": "咨询、方案选择和项目跟踪直至交付完成。"
+  },
+  "products": {
+    "title": "我们的产品",
+    "sub": "面向工业和建筑的各类设备、材料和零部件",
+    "p1": "建筑材料",
+    "p2": "工业设备",
+    "p3": "空调设备",
+    "p4": "压缩机",
+    "p5": "水泵",
+    "p6": "输送带",
+    "p7": "轴承",
+    "p8": "个人防护装备",
+    "p9": "仪表设备",
+    "p10": "金属结构",
+    "p11": "破碎设备",
+    "p12": "木工设备"
+  },
+  "industries": {
+    "title": "我们服务的行业",
+    "i1": "冶金",
+    "i2": "采矿业",
+    "i3": "油气行业",
+    "i4": "化学工业",
+    "i5": "制药",
+    "i6": "建筑",
+    "i7": "食品工业",
+    "i8": "纺织工业",
+    "i9": "能源"
+  },
+  "howWeWork": {
+    "title": "我们如何工作",
+    "sub": "为您的业务提供完整解决方案周期",
+    "step1_title": "分析与方案选择",
+    "step1_desc": "研究任务并选择满足您需求的最佳设备和材料",
+    "step2_title": "商业报价",
+    "step2_desc": "准备具有最佳条件的个性化报价",
+    "step3_title": "设备供应",
+    "step3_desc": "从可靠的国家和制造商按时交付",
+    "step4_title": "安装与调试",
+    "step4_desc": "专业安装、调试和投入运行",
+    "step5_title": "服务与技术支持",
+    "step5_desc": "保修和保修后服务，供应备件和耗材"
+  },
+  "portfolio": {
+    "title": "我们的产品",
+    "sub": "各类设备和材料",
+    "cat1": "建筑材料",
+    "cat2": "工业设备",
+    "cat3": "工程解决方案",
+    "cat4": "零部件"
+  },
+  "advantages": {
+    "title": "为什么选择GSK-1",
+    "a1": "可靠性",
+    "a1_desc": "保证产品质量和交付期限。",
+    "a2": "综合方法",
+    "a2_desc": "为每个项目提供综合解决方案和个性化服务。",
+    "a3": "合作伙伴关系",
+    "a3_desc": "建立基于信任和成果的长期关系。",
+    "a4": "发展",
+    "a4_desc": "不断发展，扩大能力和供货地理范围。"
+  },
+  "contacts": {
+    "cta_title": "还有疑问吗？",
+    "name": "姓名",
+    "phone": "电话号码",
+    "phone_val": "+998 (78) 707-10-20",
+    "phone_val2": "+998 (90) 887-87-70",
+    "comment": "留言",
+    "submit": "提交",
+    "sending": "发送中...",
+    "success": "申请已发送！我们将与您联系。",
+    "agree": "我同意处理个人数据",
+    "address_val": "塔什干市，亚卡萨赖区，阿卜杜拉·卡赫哈尔第9巷，22号 (Business Center Limaa)",
+    "email_val": "info{'@'}gsk1.com",
+    "telegram": "@gsk1_uzb"
+  },
+  "footer": {
+    "partners_title": "供货地理",
+    "social": "社交媒体",
+    "rights": "版权所有。"
+  },
+  "admin": {
+    "title": "管理面板",
+    "applications": "申请",
+    "portfolio_mgmt": "作品集管理",
+    "login": "登录",
+    "password": "密码",
+    "logout": "退出",
+    "no_apps": "暂无申请。",
+    "add_project": "添加项目",
+    "delete": "删除",
+    "save": "保存",
+    "project_title": "项目名称",
+    "project_desc": "描述",
+    "project_category": "类别",
+    "project_image": "图片链接",
+    "project_year": "年份",
+    "date": "日期",
+    "status": "状态",
+    "new": "新",
+    "read": "已读",
+    "mark_read": "标记为已读"
+  }
+}

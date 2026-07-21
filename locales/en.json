@@ -1,0 +1,160 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "portfolio": "Products",
+    "advantages": "Advantages",
+    "contacts": "Contacts",
+    "stats": "Numbers",
+    "menu": "Menu",
+    "admin": "Admin"
+  },
+  "hero": {
+    "title": "Reliable partner in comprehensive supply solutions",
+    "subtitle": "GSK-1 — supply of equipment, materials and engineering solutions for industry and construction.",
+    "badge": "Turnkey Solutions",
+    "cta": "Our Products"
+  },
+  "about": {
+    "desc": "GSK-1 combines expertise in international supply, construction industry and project management, offering customers comprehensive turnkey solutions.",
+    "mission_heading": "Reliable partner in construction and supply",
+    "mission_sub": "Over 17 years in the market",
+    "mission_text": "GSK-1 is a dynamically developing company specializing in comprehensive supply of materials, equipment and engineering solutions for construction and industrial projects of any complexity."
+  },
+  "stats": {
+    "projects_label": "projects",
+    "projects_sub": "completed worldwide",
+    "clients_label": "clients",
+    "clients_sub": "satisfied with cooperation",
+    "experience_label": "years of experience",
+    "experience_sub": "in the supply market",
+    "continents_label": "continents",
+    "continents_sub": "Eurasia, North America, Africa"
+  },
+  "director": {
+    "title": "Your project is in safe hands",
+    "quote": "We supply construction materials, industrial equipment and engineering products for facilities of various scales, supporting the project at all stages — from product selection to delivery on site.",
+    "name": "Tandalidis Pavel Dmitrievich",
+    "role": "General Director of GSK-1 LLC"
+  },
+  "services": {
+    "heading": "Areas of Activity",
+    "sub": "GSK-1 provides a full cycle of equipment, materials and engineering solutions supply for projects of any complexity.",
+    "s1_title": "Construction Materials",
+    "s1_desc": "Supply of a wide range of construction materials for industrial and civil facilities.",
+    "s2_title": "Industrial Equipment",
+    "s2_desc": "Comprehensive supply of technological and engineering equipment.",
+    "s3_title": "International Logistics",
+    "s3_desc": "Organization of transportation, customs clearance and delivery to the site.",
+    "s4_title": "Facility Outfitting",
+    "s4_desc": "Comprehensive supply of construction and production sites.",
+    "s5_title": "Supply Management",
+    "s5_desc": "Control of deadlines, quality and contract execution at all stages.",
+    "s6_title": "Engineering Support",
+    "s6_desc": "Consulting, solution selection and project support until delivery completion."
+  },
+  "products": {
+    "title": "Our Products",
+    "sub": "Wide range of equipment, materials and components for industry and construction",
+    "p1": "Construction Materials",
+    "p2": "Industrial Equipment",
+    "p3": "Climate Equipment",
+    "p4": "Compressors",
+    "p5": "Pumps",
+    "p6": "Conveyor Belts",
+    "p7": "Bearings",
+    "p8": "Personal Protective Equipment",
+    "p9": "Instrumentation (KIP)",
+    "p10": "Metal Structures",
+    "p11": "Crushing Equipment",
+    "p12": "Woodworking Equipment"
+  },
+  "industries": {
+    "title": "Industries We Serve",
+    "i1": "Metallurgy",
+    "i2": "Mining",
+    "i3": "Oil & Gas",
+    "i4": "Chemical Industry",
+    "i5": "Pharmaceuticals",
+    "i6": "Construction",
+    "i7": "Food Industry",
+    "i8": "Textile Industry",
+    "i9": "Energy"
+  },
+  "howWeWork": {
+    "title": "How We Work",
+    "sub": "Full cycle of solutions for your business",
+    "step1_title": "Analysis & Solution Selection",
+    "step1_desc": "We study the objectives and select optimal equipment and materials for your needs",
+    "step2_title": "Commercial Proposal",
+    "step2_desc": "We prepare an individual offer with the best terms",
+    "step3_title": "Equipment Supply",
+    "step3_desc": "We deliver from reliable countries and manufacturers on time",
+    "step4_title": "Installation & Commissioning",
+    "step4_desc": "Professional installation, commissioning and putting into operation",
+    "step5_title": "Service & Technical Support",
+    "step5_desc": "Warranty and post-warranty service, supply of spare parts and consumables"
+  },
+  "portfolio": {
+    "title": "Our Products",
+    "sub": "Wide range of equipment and materials",
+    "cat1": "Construction Materials",
+    "cat2": "Industrial Equipment",
+    "cat3": "Engineering Solutions",
+    "cat4": "Components"
+  },
+  "advantages": {
+    "title": "Why Choose GSK-1",
+    "a1": "Reliability",
+    "a1_desc": "We guarantee product quality and delivery deadlines.",
+    "a2": "Comprehensive Approach",
+    "a2_desc": "We offer comprehensive solutions and individual approach to each project.",
+    "a3": "Partnership",
+    "a3_desc": "We build long-term relationships based on trust and results.",
+    "a4": "Growth",
+    "a4_desc": "We constantly develop, expand capabilities and delivery geography."
+  },
+  "contacts": {
+    "cta_title": "Have questions?",
+    "name": "Name",
+    "phone": "Phone number",
+    "phone_val": "+998 (78) 707-10-20",
+    "phone_val2": "+998 (90) 887-87-70",
+    "comment": "Comment",
+    "submit": "Submit",
+    "sending": "Sending...",
+    "success": "Request sent! We will contact you.",
+    "agree": "I agree to personal data processing",
+    "address_val": "Tashkent, Yakkasaray district, 9th Abdulla Kahhara passage, 22 (Business Center Limaa)",
+    "email_val": "info{'@'}gsk1.com",
+    "telegram": "@gsk1_uzb"
+  },
+  "footer": {
+    "partners_title": "Supply Geography",
+    "social": "Follow us on social media",
+    "rights": "All rights reserved."
+  },
+  "admin": {
+    "title": "Admin panel",
+    "applications": "Applications",
+    "portfolio_mgmt": "Portfolio management",
+    "login": "Login",
+    "password": "Password",
+    "logout": "Logout",
+    "no_apps": "No applications yet.",
+    "add_project": "Add project",
+    "delete": "Delete",
+    "save": "Save",
+    "project_title": "Project title",
+    "project_desc": "Description",
+    "project_category": "Category",
+    "project_image": "Image URL",
+    "project_year": "Year",
+    "date": "Date",
+    "status": "Status",
+    "new": "New",
+    "read": "Read",
+    "mark_read": "Read"
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "nav": {
+    "home": "Bosh sahifa",
+    "about": "Biz haqimizda",
+    "services": "Yo'nalishlar",
+    "portfolio": "Mahsulotlar",
+    "advantages": "Afzalliklar",
+    "contacts": "Aloqa",
+    "stats": "Raqamlar",
+    "menu": "Menyu",
+    "admin": "Admin"
+  },
+  "hero": {
+    "title": "Kompleks yetkazib berish sohasida ishonchli hamkor",
+    "subtitle": "GSK-1 — sanoat va qurilish uchun uskunalar, materiallar va muhandislik yechimlarini yetkazib berish.",
+    "badge": "Tayyor yechimlar",
+    "cta": "Mahsulotlarimiz"
+  },
+  "about": {
+    "desc": "GSK-1 xalqaro yetkazib berish, qurilish sohasi va loyihalarni boshqarish tajribasini birlashtirgan holda, buyurtmachilarga tayyor kompleks yechimlarni taklif etadi.",
+    "mission_heading": "Qurilish va yetkazib berishda ishonchli hamkor",
+    "mission_sub": "Bozorda 17 yildan ortiq",
+    "mission_text": "GSK-1 – har qanday murakkablikdagi qurilish va sanoat loyihalari uchun materiallar, uskunalar va muhandislik yechimlarini kompleks yetkazib berishga ixtisoslashgan dinamik rivojlanayotgan kompaniya."
+  },
+  "stats": {
+    "projects_label": "loyiha",
+    "projects_sub": "dunyo bo'ylab amalga oshirilgan",
+    "clients_label": "mijoz",
+    "clients_sub": "hamkorlikdan mamnun",
+    "experience_label": "yillik tajriba",
+    "experience_sub": "yetkazib berish bozorida",
+    "continents_label": "qit'a",
+    "continents_sub": "Yevroosiyo, Shimoliy Amerika, Afrika"
+  },
+  "director": {
+    "title": "Loyihangiz ishonchli qo'llarda",
+    "quote": "Biz turli ko'lamdagi ob'ektlar uchun qurilish materiallari, sanoat uskunalari va muhandislik mahsulotlarini yetkazib beramiz, loyihani barcha bosqichlarda — mahsulot tanlashdan ob'ektga yetkazib berishgacha kuzatib boramiz.",
+    "name": "Tandalidis Pavel Dmitriyevich",
+    "role": "«GSK-1» MChJ Bosh direktori"
+  },
+  "services": {
+    "heading": "Faoliyat yo'nalishlari",
+    "sub": "GSK-1 har qanday murakkablikdagi loyihalarni amalga oshirish uchun uskunalar, materiallar va muhandislik yechimlarini to'liq yetkazib berish tsiklini ta'minlaydi.",
+    "s1_title": "Qurilish materiallari",
+    "s1_desc": "Sanoat va fuqaro ob'ektlari uchun keng assortimentdagi qurilish materiallarini yetkazib berish.",
+    "s2_title": "Sanoat uskunalari",
+    "s2_desc": "Texnologik va muhandislik uskunalarini kompleks yetkazib berish.",
+    "s3_title": "Xalqaro logistika",
+    "s3_desc": "Tashishni tashkil etish, bojxona rasmiylashtiruvi va ob'ektgacha yetkazib berish.",
+    "s4_title": "Ob'ektlarni jihozlash",
+    "s4_desc": "Qurilish va ishlab chiqarish maydonchalarini kompleks ta'minlash.",
+    "s5_title": "Yetkazib berishni boshqarish",
+    "s5_desc": "Barcha bosqichlarda muddatlar, sifat va shartnomalar bajarilishini nazorat qilish.",
+    "s6_title": "Muhandislik xizmati",
+    "s6_desc": "Maslahatlar, yechimlarni tanlash va yetkazib berish yakunlanguncha loyihani kuzatib borish."
+  },
+  "products": {
+    "title": "Mahsulotlarimiz",
+    "sub": "Sanoat va qurilish uchun uskunalar, materiallar va ehtiyot qismlarning keng assortimenti",
+    "p1": "Qurilish materiallari",
+    "p2": "Sanoat uskunalari",
+    "p3": "Iqlim uskunalari",
+    "p4": "Kompressorlar",
+    "p5": "Nasoslar",
+    "p6": "Konveyer lentalari",
+    "p7": "Podshipniklar",
+    "p8": "Shaxsiy himoya vositalari",
+    "p9": "Nazorat-o'lchov asboblari (KIP)",
+    "p10": "Metall konstruktsiyalar",
+    "p11": "Maydalash uskunalari",
+    "p12": "Yog'ochga ishlov berish uskunalari"
+  },
+  "industries": {
+    "title": "Biz xizmat ko'rsatadigan tarmoqlar",
+    "i1": "Metallurgiya",
+    "i2": "Kon sanoati",
+    "i3": "Neft-gaz sanoati",
+    "i4": "Kimyo sanoati",
+    "i5": "Farmatsevtika",
+    "i6": "Qurilish",
+    "i7": "Oziq-ovqat sanoati",
+    "i8": "To'qimachilik sanoati",
+    "i9": "Energetika"
+  },
+  "howWeWork": {
+    "title": "Qanday ishlaymiz",
+    "sub": "Biznesingiz uchun to'liq yechimlar tsikli",
+    "step1_title": "Tahlil va yechim tanlash",
+    "step1_desc": "Vazifalarni o'rganamiz va ehtiyojlaringizga mos optimal uskunalar va materiallarni tanlaymiz",
+    "step2_title": "Tijorat taklifi",
+    "step2_desc": "Eng yaxshi shartlar bilan individual taklif tayyorlaymiz",
+    "step3_title": "Uskunani yetkazib berish",
+    "step3_desc": "Ishonchli mamlakatlar va ishlab chiqaruvchilardan o'z vaqtida yetkazib beramiz",
+    "step4_title": "Montaj va ishga tushirish",
+    "step4_desc": "Professional montaj, ishga tushirish ishlari va foydalanishga topshirish",
+    "step5_title": "Servis va texnik yordam",
+    "step5_desc": "Kafolat va kafolatdan keyingi xizmat ko'rsatish, ehtiyot qismlar va sarflanuvchi materiallarni yetkazib berish"
+  },
+  "portfolio": {
+    "title": "Mahsulotlarimiz",
+    "sub": "Uskunalar va materiallarning keng assortimenti",
+    "cat1": "Qurilish materiallari",
+    "cat2": "Sanoat uskunalari",
+    "cat3": "Muhandislik yechimlari",
+    "cat4": "Ehtiyot qismlar"
+  },
+  "advantages": {
+    "title": "Nima uchun GSK-1 ni tanlashadi",
+    "a1": "Ishonchlilik",
+    "a1_desc": "Mahsulot sifati va yetkazib berish muddatlariga rioya qilishni kafolatlaymiz.",
+    "a2": "Kompleks yondashuv",
+    "a2_desc": "Har bir loyihaga individual yondashuv va kompleks yechimlarni taklif etamiz.",
+    "a3": "Hamkorlik",
+    "a3_desc": "Ishonch va natijaga asoslangan uzoq muddatli munosabatlarni quramiz.",
+    "a4": "Rivojlanish",
+    "a4_desc": "Doimiy rivojlanamiz, imkoniyatlar va yetkazib berish geografiyasini kengayttiramiz."
+  },
+  "contacts": {
+    "cta_title": "Savollaringiz bormi?",
+    "name": "Ism",
+    "phone": "Telefon raqami",
+    "phone_val": "+998 (78) 707-10-20",
+    "phone_val2": "+998 (90) 887-87-70",
+    "comment": "Izoh",
+    "submit": "Yuborish",
+    "sending": "Yuborilmoqda...",
+    "success": "So'rov yuborildi! Biz siz bilan bog'lanamiz.",
+    "agree": "Shaxsiy ma'lumotlarni qayta ishlashga roziman",
+    "address_val": "Toshkent, Yakkasaroy tumani, Abdulla Qahhor 9-tor ko'chasi, 22 (Business Center Limaa)",
+    "email_val": "info{'@'}gsk1.com",
+    "telegram": "@gsk1_uzb"
+  },
+  "footer": {
+    "partners_title": "Yetkazib berish geografiyasi",
+    "social": "Ijtimoiy tarmoqlarda",
+    "rights": "Barcha huquqlar himoyalangan."
+  },
+  "admin": {
+    "title": "Admin panel",
+    "applications": "Arizalar",
+    "portfolio_mgmt": "Portfolio boshqaruvi",
+    "login": "Kirish",
+    "password": "Parol",
+    "logout": "Chiqish",
+    "no_apps": "Hozircha arizalar yo'q.",
+    "add_project": "Loyiha qo'shish",
+    "delete": "O'chirish",
+    "save": "Saqlash",
+    "project_title": "Loyiha nomi",
+    "project_desc": "Tavsif",
+    "project_category": "Kategoriya",
+    "project_image": "Rasm URL",
+    "project_year": "Yil",
+    "date": "Sana",
+    "status": "Holat",
+    "new": "Yangi",
+    "read": "O'qilgan",
+    "mark_read": "O'qilgan deb belgilash"
+  }
+}
