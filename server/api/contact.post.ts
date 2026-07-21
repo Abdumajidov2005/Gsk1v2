@@ -1,30 +1,4 @@
-import { readFileSync, writeFileSync, existsSync } from 'fs'
-import { resolve } from 'path'
-
-const DATA_FILE = resolve('.data/applications.json')
-
-function ensureDataDir() {
-  const dir = resolve('.data')
-  if (!existsSync(dir)) {
-    const { mkdirSync } = require('fs')
-    mkdirSync(dir, { recursive: true })
-  }
-}
-
-function getApplications() {
-  ensureDataDir()
-  if (!existsSync(DATA_FILE)) return []
-  try {
-    return JSON.parse(readFileSync(DATA_FILE, 'utf-8'))
-  } catch {
-    return []
-  }
-}
-
-function saveApplications(apps: any[]) {
-  ensureDataDir()
-  writeFileSync(DATA_FILE, JSON.stringify(apps, null, 2))
-}
+import { readJsonFile, writeJsonFile } from '../utils/storage'
 
 export default defineEventHandler(async (event) => {
   const body = await readBody(event)
@@ -44,10 +18,10 @@ export default defineEventHandler(async (event) => {
     status: 'new',
   }
 
-  // Save to file
-  const apps = getApplications()
+  // Save to storage
+  const apps = readJsonFile('applications.json')
   apps.unshift(application)
-  saveApplications(apps)
+  writeJsonFile('applications.json', apps)
 
   // Send email notification
   const config = useRuntimeConfig()

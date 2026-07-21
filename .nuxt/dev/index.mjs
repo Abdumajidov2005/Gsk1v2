@@ -7,7 +7,7 @@ import { defineEventHandler, handleCacheHeaders, splitCookiesString, createEvent
 import { escapeHtml } from 'file://D:/Asosiy%20loyihalar/gsk1website/node_modules/@vue/shared/dist/shared.cjs.js';
 import viteNodeEntry_mjs from 'file://D:/Asosiy%20loyihalar/gsk1website/node_modules/@nuxt/vite-builder/dist/vite-node-entry.mjs';
 import { viteNodeFetch } from 'file://D:/Asosiy%20loyihalar/gsk1website/node_modules/@nuxt/vite-builder/dist/vite-node.mjs';
-import { promises, existsSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { promises, existsSync, readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 import { createRenderer, getRequestDependencies, getPreloadLinks, getPrefetchLinks } from 'file://D:/Asosiy%20loyihalar/gsk1website/node_modules/vue-bundle-renderer/dist/runtime.mjs';
 import { renderToString } from 'file://D:/Asosiy%20loyihalar/gsk1website/node_modules/vue/server-renderer/index.mjs';
 import { klona } from 'file://D:/Asosiy%20loyihalar/gsk1website/node_modules/klona/dist/index.mjs';
@@ -3375,14 +3375,39 @@ const styles$1 = /*#__PURE__*/Object.freeze(/*#__PURE__*/Object.defineProperty({
   default: styles
 }, Symbol.toStringTag, { value: 'Module' }));
 
-const DATA_FILE$5 = resolve(".data/applications.json");
-const applications_get = defineEventHandler(() => {
-  if (!existsSync(DATA_FILE$5)) return [];
-  try {
-    return JSON.parse(readFileSync(DATA_FILE$5, "utf-8"));
-  } catch {
-    return [];
+function getDataDir() {
+  if (process.env.VERCEL) {
+    return "/tmp";
   }
+  const dir = join(process.cwd(), ".data");
+  if (!existsSync(dir)) {
+    mkdirSync(dir, { recursive: true });
+  }
+  return dir;
+}
+function getDataFilePath(filename) {
+  return join(getDataDir(), filename);
+}
+function readJsonFile(filename, fallback = []) {
+  const filepath = getDataFilePath(filename);
+  if (!existsSync(filepath)) return fallback;
+  try {
+    return JSON.parse(readFileSync(filepath, "utf-8"));
+  } catch {
+    return fallback;
+  }
+}
+function writeJsonFile(filename, data) {
+  const filepath = getDataFilePath(filename);
+  const dir = getDataDir();
+  if (!existsSync(dir)) {
+    mkdirSync(dir, { recursive: true });
+  }
+  writeFileSync(filepath, JSON.stringify(data, null, 2));
+}
+
+const applications_get = defineEventHandler(() => {
+  return readJsonFile("applications.json");
 });
 
 const applications_get$1 = /*#__PURE__*/Object.freeze(/*#__PURE__*/Object.defineProperty({
@@ -3390,20 +3415,19 @@ const applications_get$1 = /*#__PURE__*/Object.freeze(/*#__PURE__*/Object.define
   default: applications_get
 }, Symbol.toStringTag, { value: 'Module' }));
 
-const DATA_FILE$4 = resolve(".data/applications.json");
 const applications_patch = defineEventHandler(async (event) => {
   const body = await readBody(event);
   const { id, status } = body;
-  if (!existsSync(DATA_FILE$4)) {
+  const apps = readJsonFile("applications.json");
+  if (!apps.length) {
     throw createError({ statusCode: 404, message: "No applications found" });
   }
-  const apps = JSON.parse(readFileSync(DATA_FILE$4, "utf-8"));
   const app = apps.find((a) => a.id === id);
   if (!app) {
     throw createError({ statusCode: 404, message: "Application not found" });
   }
   app.status = status;
-  writeFileSync(DATA_FILE$4, JSON.stringify(apps, null, 2));
+  writeJsonFile("applications.json", apps);
   return { success: true };
 });
 
@@ -3426,27 +3450,6 @@ const auth_post$1 = /*#__PURE__*/Object.freeze(/*#__PURE__*/Object.definePropert
   default: auth_post
 }, Symbol.toStringTag, { value: 'Module' }));
 
-const DATA_FILE$3 = resolve(".data/applications.json");
-function ensureDataDir$1() {
-  const dir = resolve(".data");
-  if (!existsSync(dir)) {
-    const { mkdirSync } = require("fs");
-    mkdirSync(dir, { recursive: true });
-  }
-}
-function getApplications() {
-  ensureDataDir$1();
-  if (!existsSync(DATA_FILE$3)) return [];
-  try {
-    return JSON.parse(readFileSync(DATA_FILE$3, "utf-8"));
-  } catch {
-    return [];
-  }
-}
-function saveApplications(apps) {
-  ensureDataDir$1();
-  writeFileSync(DATA_FILE$3, JSON.stringify(apps, null, 2));
-}
 const contact_post = defineEventHandler(async (event) => {
   const body = await readBody(event);
   const { name, email, phone, message } = body;
@@ -3462,9 +3465,9 @@ const contact_post = defineEventHandler(async (event) => {
     date: (/* @__PURE__ */ new Date()).toISOString(),
     status: "new"
   };
-  const apps = getApplications();
+  const apps = readJsonFile("applications.json");
   apps.unshift(application);
-  saveApplications(apps);
+  writeJsonFile("applications.json", apps);
   const config = useRuntimeConfig();
   if (config.smtpHost) {
     try {
@@ -3505,16 +3508,15 @@ const contact_post$1 = /*#__PURE__*/Object.freeze(/*#__PURE__*/Object.defineProp
   default: contact_post
 }, Symbol.toStringTag, { value: 'Module' }));
 
-const DATA_FILE$2 = resolve(".data/portfolio.json");
 const portfolio_delete = defineEventHandler(async (event) => {
   const body = await readBody(event);
   const { id } = body;
-  if (!existsSync(DATA_FILE$2)) {
+  const projects = readJsonFile("portfolio.json");
+  if (!projects.length) {
     throw createError({ statusCode: 404, message: "No projects found" });
   }
-  let projects = JSON.parse(readFileSync(DATA_FILE$2, "utf-8"));
-  projects = projects.filter((p) => p.id !== id);
-  writeFileSync(DATA_FILE$2, JSON.stringify(projects, null, 2));
+  const filtered = projects.filter((p) => p.id !== id);
+  writeJsonFile("portfolio.json", filtered);
   return { success: true };
 });
 
@@ -3523,14 +3525,8 @@ const portfolio_delete$1 = /*#__PURE__*/Object.freeze(/*#__PURE__*/Object.define
   default: portfolio_delete
 }, Symbol.toStringTag, { value: 'Module' }));
 
-const DATA_FILE$1 = resolve(".data/portfolio.json");
 const portfolio_get = defineEventHandler(() => {
-  if (!existsSync(DATA_FILE$1)) return [];
-  try {
-    return JSON.parse(readFileSync(DATA_FILE$1, "utf-8"));
-  } catch {
-    return [];
-  }
+  return readJsonFile("portfolio.json");
 });
 
 const portfolio_get$1 = /*#__PURE__*/Object.freeze(/*#__PURE__*/Object.defineProperty({
@@ -3538,20 +3534,6 @@ const portfolio_get$1 = /*#__PURE__*/Object.freeze(/*#__PURE__*/Object.definePro
   default: portfolio_get
 }, Symbol.toStringTag, { value: 'Module' }));
 
-const DATA_FILE = resolve(".data/portfolio.json");
-function ensureDataDir() {
-  const dir = resolve(".data");
-  if (!existsSync(dir)) mkdirSync(dir, { recursive: true });
-}
-function getProjects() {
-  ensureDataDir();
-  if (!existsSync(DATA_FILE)) return [];
-  try {
-    return JSON.parse(readFileSync(DATA_FILE, "utf-8"));
-  } catch {
-    return [];
-  }
-}
 const portfolio_post = defineEventHandler(async (event) => {
   const body = await readBody(event);
   const { title, description, category, image, year } = body;
@@ -3566,9 +3548,9 @@ const portfolio_post = defineEventHandler(async (event) => {
     image: image || "",
     year: year || (/* @__PURE__ */ new Date()).getFullYear().toString()
   };
-  const projects = getProjects();
+  const projects = readJsonFile("portfolio.json");
   projects.push(project);
-  writeFileSync(DATA_FILE, JSON.stringify(projects, null, 2));
+  writeJsonFile("portfolio.json", projects);
   return project;
 });
 

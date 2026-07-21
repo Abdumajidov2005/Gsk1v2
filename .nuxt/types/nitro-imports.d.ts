@@ -48,6 +48,7 @@ declare global {
   const fromPlainHandler: typeof import('../../node_modules/h3').fromPlainHandler
   const fromWebHandler: typeof import('../../node_modules/h3').fromWebHandler
   const getCookie: typeof import('../../node_modules/h3').getCookie
+  const getDataFilePath: typeof import('../../server/utils/storage').getDataFilePath
   const getHeader: typeof import('../../node_modules/h3').getHeader
   const getHeaders: typeof import('../../node_modules/h3').getHeaders
   const getMethod: typeof import('../../node_modules/h3').getMethod
@@ -89,6 +90,7 @@ declare global {
   const proxyRequest: typeof import('../../node_modules/h3').proxyRequest
   const readBody: typeof import('../../node_modules/h3').readBody
   const readFormData: typeof import('../../node_modules/h3').readFormData
+  const readJsonFile: typeof import('../../server/utils/storage').readJsonFile
   const readMultipartFormData: typeof import('../../node_modules/h3').readMultipartFormData
   const readRawBody: typeof import('../../node_modules/h3').readRawBody
   const readValidatedBody: typeof import('../../node_modules/h3').readValidatedBody
@@ -128,6 +130,7 @@ declare global {
   const useSession: typeof import('../../node_modules/h3').useSession
   const useStorage: typeof import('../../node_modules/nitropack/dist/runtime/internal/storage').useStorage
   const writeEarlyHints: typeof import('../../node_modules/h3').writeEarlyHints
+  const writeJsonFile: typeof import('../../server/utils/storage').writeJsonFile
 }
 // for type re-export
 declare global {
@@ -150,3 +153,4 @@ export { defineNitroErrorHandler } from 'nitropack/runtime/internal/error/utils'
 export { buildAssetsURL as __buildAssetsURL, publicAssetsURL as __publicAssetsURL } from 'D:/Asosiy loyihalar/gsk1website/node_modules/@nuxt/nitro-server/dist/runtime/utils/paths';
 export { defineAppConfig } from 'D:/Asosiy loyihalar/gsk1website/node_modules/@nuxt/nitro-server/dist/runtime/utils/config';
 export { defineI18nLocale, defineI18nConfig } from 'D:/Asosiy loyihalar/gsk1website/node_modules/@nuxtjs/i18n/dist/runtime/composables/shared';
+export { getDataFilePath, readJsonFile, writeJsonFile } from 'D:/Asosiy loyihalar/gsk1website/server/utils/storage';

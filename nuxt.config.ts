@@ -5,6 +5,10 @@ export default defineNuxtConfig({
     appManifest: false,
   },
 
+  nitro: {
+    preset: 'vercel',
+  },
+
   routeRules: {
     '/**': { ssr: false },
   },

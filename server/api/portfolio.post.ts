@@ -1,22 +1,4 @@
-import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'fs'
-import { resolve } from 'path'
-
-const DATA_FILE = resolve('.data/portfolio.json')
-
-function ensureDataDir() {
-  const dir = resolve('.data')
-  if (!existsSync(dir)) mkdirSync(dir, { recursive: true })
-}
-
-function getProjects() {
-  ensureDataDir()
-  if (!existsSync(DATA_FILE)) return []
-  try {
-    return JSON.parse(readFileSync(DATA_FILE, 'utf-8'))
-  } catch {
-    return []
-  }
-}
+import { readJsonFile, writeJsonFile } from '../utils/storage'
 
 export default defineEventHandler(async (event) => {
   const body = await readBody(event)
@@ -35,9 +17,9 @@ export default defineEventHandler(async (event) => {
     year: year || new Date().getFullYear().toString(),
   }
 
-  const projects = getProjects()
+  const projects = readJsonFile('portfolio.json')
   projects.push(project)
-  writeFileSync(DATA_FILE, JSON.stringify(projects, null, 2))
+  writeJsonFile('portfolio.json', projects)
 
   return project
 })
